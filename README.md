@@ -12,6 +12,8 @@ GitHub has no API for attaching an image to a PR description, so an agent that h
 taken a screenshot has nowhere to put it. prunto is that place, and it serves a skill file
 that tells the agent how to use it.
 
+Works with Claude Code, Codex, Cursor and any agent that can run curl.
+
 ![An agent session: asked for a PR with a screenshot, it captures the page, uploads it to prunto, shows the PR body, and posts it](docs/agent.png)
 
 ## Supercharge your PR review process
@@ -100,6 +102,12 @@ anything that must outlive the file to the repo instead.
 - [Changelog](CHANGELOG.md): what changed in each version.
 
 Images are published as `:latest` from `master` and as `:1.2.3` / `:1.2` from every `vX.Y.Z` tag.
+
+## More from the author
+
+- [specdrop](https://github.com/igorkasyanchuk/specdrop): task specs for AI agents: write a Notion-like spec, share a link, get results back.
+- [artifacto](https://github.com/igorkasyanchuk/artifacto): drop an HTML file, get a link with comments your agent can read.
+- All projects: [igorkasyanchuk.com](https://www.igorkasyanchuk.com/)
 
 ## Licence
 
