@@ -5,7 +5,8 @@ description: Upload a local image, GIF or short video to Prunto and put the retu
 
 # prunto-screenshot
 
-GitHub has no API for attaching an image to a PR description. This skill closes that gap:
+GitHub CLI can attach images itself (`gh pr create --attach`, needs push access to the repo),
+which covers the simple case. Use this skill to host the image on your own prunto instance:
 upload the file to {{.BaseURL}}, get back a public URL, paste the markdown into the PR body.
 
 ## Before you upload
