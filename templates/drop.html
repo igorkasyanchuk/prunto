@@ -183,8 +183,8 @@
   <section class="section" id="why" aria-labelledby="why-title">
     <h2 id="why-title">The problem</h2>
     <p class="lede">
-      GitHub has no API to attach an image to a PR description. Your agent takes the screenshot
-      and has nowhere to put it.
+      <code>gh --attach</code> covers the simple case, if you have push access to the repo. For
+      a host of your own, with tokens and expiry, your agent needs somewhere to put the screenshot.
     </p>
 
     <div class="compare">
@@ -211,7 +211,7 @@
     <ul class="wins">
       <li class="win">
         <span class="win-tag">Problem</span>
-        <strong>No way for an agent to attach an image</strong>
+        <strong>No image host of your own for agents</strong>
         <span class="win-how"><b>How</b> A public URL per upload, plus a skill that tells the agent to use it.</span>
       </li>
       <li class="win">

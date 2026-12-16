@@ -8,9 +8,11 @@ Self-hosted image host for pull request screenshots, built for AI coding agents.
 uploads the screenshot with one HTTP request and pastes the returned markdown into the PR
 body. Files stay until you delete them, or expire on a schedule you set.
 
-GitHub has no API for attaching an image to a PR description, so an agent that has just
-taken a screenshot has nowhere to put it. prunto is that place, and it serves a skill file
-that tells the agent how to use it.
+GitHub CLI now supports attaching images to PR descriptions
+([`gh pr create --attach`](https://github.blog/changelog/2026-09-01-github-cli-media-in-issues-pull-requests-and-comments),
+needs push access to the repo), and that covers the simple case. prunto still helps when you
+want your own instance: a public URL per upload, token-gated, metadata stripped, expiry on
+your terms, and a skill file that tells the agent how to use it.
 
 Works with Claude Code, Codex, Cursor and any agent that can run curl.
 
